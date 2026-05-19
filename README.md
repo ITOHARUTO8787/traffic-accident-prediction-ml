@@ -1,1 +1,0 @@
-# traffic-accident-prediction-ml
